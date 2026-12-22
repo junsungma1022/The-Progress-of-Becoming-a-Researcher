@@ -1,2 +1,3 @@
 # The-Process-of-Becoming-a-Researcher
-This Repo shows the process of becoming a ML researcher. Everything in this repo is maden by my hands. In this repo I never used AI.
+This Repo shows the process of becoming a ML researcher. 
+Everything in this repo is made by my hands. In this repo I never used AI.
