@@ -126,7 +126,7 @@ class MLP:
         return show
 
 
-if __name__=="main":
+if __name__=="__main__":
     a = MLP([3,4,4,1])
     # -------Target--------
     target=[Value(0.75),Value(-0.3),Value(-0.75),Value(0.5)]
